@@ -1,10 +1,10 @@
-# Hướng dẫn cài đặt XView trên Android Auto
+# Hướng dẫn cài đặt XView trên điện thoại hệ điều hành android
 
 Hướng dẫn này trình bày cách dùng **Shizuku** và **UnknownAuto** để cài XView trên điện thoại Android, sau đó sử dụng XView trên màn hình Android Auto.
 
 ## 1. Chuẩn bị
 
-Cài đặt hai ứng dụng sau trên điện thoại:
+Cài đặt hai ứng dụng sau trên điện thoại (khuyến nghị cài trên điện thoại phụ vì phải bật gỡ lỗi để dùng **Shizuku**):
 
 - **UnknownAuto**: tải tệp APK từ [trang phát hành UnknownAuto trên GitHub](https://github.com/GitMag/UnknownAuto/releases), sau đó cài đặt.
 - **Shizuku**: cài đặt từ Google Play.
@@ -75,4 +75,4 @@ Cài đặt hai ứng dụng sau trên điện thoại:
 
     ![Mở XView](images/B15.jpg)
 
-Sau khi cài đặt thành công, bạn có thể gỡ Shizuku và UnknownAuto nếu không còn cần dùng đến.
+Sau khi cài đặt thành công, bạn có thể gỡ **Shizuku** và **UnknownAuto** nếu không còn cần dùng đến (nếu không cần update phiên bản tiếp theo).
