@@ -1,6 +1,6 @@
 # Hướng dẫn cài đặt XView trên điện thoại Android
 
-Hướng dẫn này trình bày cách sử dụng **Shizuku** và **UnknownAuto** để cài đặt XView trên điện thoại Android, sau đó sử dụng XView trên màn hình Android Auto.
+Hướng dẫn này trình bày cách sử dụng **Shizuku** và **UnknownAuto** để cài đặt XView trên điện thoại Android
 
 ## 1. Chuẩn bị
 
