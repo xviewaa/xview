@@ -4,6 +4,12 @@ Hướng dẫn này trình bày cách sử dụng **Shizuku** và **UnknownAuto*
 
 ## 1. Chuẩn bị
 
+### Đối với cách cài đặt bằng google play store
+- Hiện tại đang là bản test cho nên cần thêm gmail vào danh sách test, vì vậy cần liên hệ với admin để thêm gmail vào danh sách test
+- [Link tải phần mềm qua google play](https://play.google.com/apps/internaltest/4701713531478972884)
+- [Liên hệ với admin](https://www.facebook.com/share/1DoNpacedJ/)
+
+### Đối với cách cài đặt bằng file apk
 Cài đặt các ứng dụng cần thiết sau trên điện thoại (khuyến nghị sử dụng điện thoại phụ vì cần bật gỡ lỗi không dây để sử dụng **Shizuku**):
 
 - **UnknownAuto**: Tải tệp APK từ [trang phát hành UnknownAuto trên GitHub](https://github.com/GitMag/UnknownAuto/releases), sau đó cài đặt. Dùng cho mục đích đánh dấu app được sử dụng đối với android auto
@@ -59,6 +65,4 @@ Mở XView vừa cài đặt và kết nối điện thoại với Android Auto 
 
 ## Hoàn tất!
 
-Sau khi cài đặt thành công, bạn có thể gỡ **Shizuku** và **UnknownAuto** nếu không còn cần sử dụng đến chúng (ví dụ: không cần cập nhật phiên bản XView tiếp theo).
-
-Nếu cần cập nhật XView trong tương lai, bạn có thể giữ lại hai ứng dụng này để thuận tiện cho quá trình cài đặt phiên bản mới.
+Chế độ sử dụng đa màn hình thì cần phải có app **Shizuku** để kết nối mới sử dụng được tính năng và cần bật tính năng gỡ lỗi wireless (cân nhắc trước khi sử dụng) 
